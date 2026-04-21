@@ -1,0 +1,101 @@
+[
+  {
+    "category": "Small",
+    "n": 8,
+    "K": 3,
+    "density": 0.3,
+    "seed": 1,
+    "feasible": true,
+    "penalty": 301.308035,
+    "runtime_ms": 9,
+    "violation": null
+  },
+  {
+    "category": "Small",
+    "n": 10,
+    "K": 4,
+    "density": 0.4,
+    "seed": 2,
+    "feasible": true,
+    "penalty": 419.753837,
+    "runtime_ms": 26,
+    "violation": null
+  },
+  {
+    "category": "Small",
+    "n": 12,
+    "K": 4,
+    "density": 0.5,
+    "seed": 3,
+    "feasible": true,
+    "penalty": 293.240236,
+    "runtime_ms": 9,
+    "violation": null
+  },
+  {
+    "category": "Medium",
+    "n": 50,
+    "K": 8,
+    "density": 0.25,
+    "seed": 10,
+    "feasible": false,
+    "penalty": null,
+    "runtime_ms": 121,
+    "violation": "F1 violated: Tasks T0 and T28 both in slot 2"
+  },
+  {
+    "category": "Medium",
+    "n": 100,
+    "K": 10,
+    "density": 0.3,
+    "seed": 11,
+    "feasible": false,
+    "penalty": null,
+    "runtime_ms": 132,
+    "violation": "F1 violated: Tasks T0 and T68 both in slot 2"
+  },
+  {
+    "category": "Medium",
+    "n": 150,
+    "K": 12,
+    "density": 0.35,
+    "seed": 12,
+    "feasible": false,
+    "penalty": null,
+    "runtime_ms": 226,
+    "violation": "F1 violated: Tasks T0 and T38 both in slot 7"
+  },
+  {
+    "category": "Stress",
+    "n": 200,
+    "K": 15,
+    "density": 0.4,
+    "seed": 20,
+    "feasible": false,
+    "penalty": null,
+    "runtime_ms": 313,
+    "violation": "F1 violated: Tasks T0 and T156 both in slot 6"
+  },
+  {
+    "category": "Stress",
+    "n": 200,
+    "K": 5,
+    "density": 0.6,
+    "seed": 21,
+    "feasible": false,
+    "penalty": null,
+    "runtime_ms": 91,
+    "violation": "Clique lb 13 > K=5 \u2192 infeasible"
+  },
+  {
+    "category": "Stress",
+    "n": 200,
+    "K": 20,
+    "density": 0.1,
+    "seed": 22,
+    "feasible": false,
+    "penalty": null,
+    "runtime_ms": 429,
+    "violation": "F1 violated: Tasks T4 and T60 both in slot 17"
+  }
+]

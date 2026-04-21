@@ -1,0 +1,18 @@
+{
+  "assignment": {
+    "T0": 3,
+    "T1": 3,
+    "T2": 0,
+    "T3": 1,
+    "T4": 1,
+    "T5": 2,
+    "T6": 1,
+    "T7": 0,
+    "T8": 2,
+    "T9": 3
+  },
+  "penalty": 3078.177763,
+  "runtime_ms": 58,
+  "feasible": true,
+  "violation_reason": null
+}
